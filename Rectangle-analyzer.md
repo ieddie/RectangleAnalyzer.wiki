@@ -18,9 +18,9 @@ It is not specified in the problem description if "contains" should be considere
 ### Return value
 It considers the result of intersection a rectangle as well and returns that in the <optional> wrapper. If optional variable doesn't have a value, it should be assumed two rectangles don't intersect
 ### Overflow
-While all input parameters to create a rectangle are int, it is possible that the right X or top Y coordinate may overflow Int.MaxValue. Thus using long for actual coordinates and calculations.
+While all input parameters for a rectangle creation are int type, it is possible that the right X or top Y coordinate may overflow Int.MaxValue. Thus using long for actual coordinates and calculations.
 ## Contains
-### Impementation only includes cases when rectangle is fully contained. If one of the sides "touches" the other rectangle, algorithm won't consider that a "containment".
+### Implementation only includes cases when rectangle is fully contained. If one of the sides "touches" the other rectangle, algorithm won't consider that a "containment".
 ## Adjacent
 ### The idea behind the implementation is such that a particular side of rectangle A can only be adjacent with 2 sides of the rectangle B. Algorithm checks all the permutations to see if one side is partially or fully contained within the respective side of another rectangle.
 
