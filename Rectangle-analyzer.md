@@ -13,4 +13,12 @@ Width and heigh parameters must be greater than 0.
 
 # NRectangle class methods implementation
 ## Intersection
-It is not specified in the problem description if "contains" is a case of intersection. For this implementation, contains is NOT considered intersection.
+### Contains is not intersection
+It is not specified in the problem description if "contains" should be considered a case of intersection. For this implementation, contains is NOT considered intersection.
+### Return value
+It considers the result of intersection a rectangle as well and returns that in the <optional> wrapper. If optional variable doesn't have a value, it should be assumed two rectangles don't intersect
+### Overflow
+While all input parameters to create a rectangle are int, it is possible that the right X or top Y coordinate may overflow Int.MaxValue. Thus using long for actual coordinates and calculations.
+## Contains
+### 
+
